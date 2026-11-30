@@ -478,5 +478,9 @@
   "allmovie": {
     "name": "allmovie",
     "url": "https://allmovies.life"
+  },
+  "animeHD": {
+    "name": "animeHD",
+    "url": "https://animahd.com"
   }
 }
