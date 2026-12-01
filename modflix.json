@@ -482,5 +482,9 @@
   "animeHD": {
     "name": "animeHD",
     "url": "https://animahd.com"
+  },
+  "gotaku": {
+    "name": "gotaku",
+    "url": "https://gotaku.to"
   }
 }
